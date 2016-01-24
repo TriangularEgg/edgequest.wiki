@@ -1,6 +1,6 @@
 Welcome to the EdgeQuest wiki!
 
-EdgeQuest is a game about some MLG dude that for some unexplained reason has a primal urge to don their trenchcoat, delve into dungeons, and slay those silver 2 scrubs with their very own dual-wielding katana samurai swords (folded over 1000 times, of course). 
+EdgeQuest is a game about an edgelord that must delve to the bottom of a dungeon to retrieve the fabled StatTrak Fedora | Fade (Factory New). That's about it really.
 
 EdgeQuest is modelled after the old-school roguelikes, but with modern twists that keep the player engaged in the turn-based action. Potions are lame, and remind me of games like D&D so those have been replaced by soda, the modern elixir. Enemies have been updated to match the standards of the online gaming community, spanning enemies from popular competitive first-person shooters, because of course that will translate well into a turn-based game. Melee weapons are still around, the fortunate dungeon crawler may find an assortment of weapons from their favourite knife simulators such as Counter Stab.
 
