@@ -11,7 +11,7 @@ Move into an enemy to stab them with your wielded implement of choice. Couldn't 
 i - opens inventory
 d - drop item (Inventory has a max of 24 items, because I cannot figure out how to create a page system)
 g - gets item on ground
-> - go down stairs
+\> - go down stairs
 < - go up stairs
 
 Equipment is managed from the inventory screen. Dual wielding happens automatically, and can be semi-configured from the menu as well.
