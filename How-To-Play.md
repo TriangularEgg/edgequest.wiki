@@ -21,6 +21,8 @@ g - gets item on ground
 
 Equipment is managed from the inventory screen. Dual wielding happens automatically, and can be semi-configured from the menu as well.
 
+## Debug
+
 Debug commands are enabled by default, considering how bad the current state of the game is
 
 r - reset the map
