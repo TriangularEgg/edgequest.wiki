@@ -15,6 +15,10 @@ d - drop item (Inventory has a max of 24 items, because I cannot figure out how 
 
 g - gets item on ground
 
+q - toggle siphon ability
+
+t - taunt
+
 \> - go down stairs
 
 < - go up stairs
