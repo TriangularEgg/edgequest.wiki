@@ -8,16 +8,16 @@ If you do not have a numpad, I am sorry for your loss. There are vim-like contro
 Move into an enemy to stab them with your wielded implement of choice. Couldn't be more simple
 
 ## Controls
--i - opens inventory
--d - drop item (Inventory has a max of 24 items, because I cannot figure out how to create a page system)
--g - gets item on ground
--\> - go down stairs
--< - go up stairs
+*i - opens inventory
+*d - drop item (Inventory has a max of 24 items, because I cannot figure out how to create a page system)
+*g - gets item on ground
+*\> - go down stairs
+*< - go up stairs
 
 Equipment is managed from the inventory screen. Dual wielding happens automatically, and can be semi-configured from the menu as well.
 
 Debug commands are enabled by default, considering how bad the current state of the game is
--r - reset the map
--v - kills everything on the map
--z - open monster spawn console
--x - open item spawn console
+*r - reset the map
+*v - kills everything on the map
+*z - open monster spawn console
+*x - open item spawn console
