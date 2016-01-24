@@ -17,4 +17,44 @@ Here's a basic 'mountain dew' item
         "effect": "heal"
     },
 
+As you can see, the name of the object must equal the id.
+You can give the item customizable features such as the character (char) and the color (color). Type must be item for all usable items. The effect of this item is a healing effect or "heal", which is essentially just a flag that says a certain function must be called when the item is used.
+
+Here is another item
+
+    "katana": {
+        "name": "katana",
+        "id": "katana",
+        "char": "/",
+        "color": "sky",
+        "chance":[[15, 1]],
+        "type": "equipment",
+        "slot": "right hand",
+        "power": 2,
+        "defense": 0,
+        "hp": 0,
+        "mana": 0
+    },
+
+This is different because it's an equipment type. Equipments are what you might think, an equipable item. Equipments cannot be usable, keep note. Equipments also can give bonuses to player stats such as defense, hp, mana, and power. This katana gives a bonus to power, because it's a weapon. The slot is where the armor will be equipped to, for example the leg or arm or hand.
+
 ## Monster
+
+Here is a basic enemy, a 'silver elite'
+
+    "silverelite": {
+        "name": "silver elite",
+        "id":"silverelite",
+        "char": "S",
+        "color": "silver",
+        "chance":[[15, 1]],
+	"hp":20,
+	"defense":1,
+	"power":5,
+	"xp":35,
+        "mana":0,
+	"death_func":"normal",
+        "ai": "normal"
+    },
+
+Monsters have names, ids, chars, colors, just like items but also have mana values for spellcasting (not implemented), ai types, and a death function. They also have stats identical to the player. This enemy has 20 HP and gives 35 XP on death. "death_func" chooses a death function to call when the monster dies, and "ai" is the starting ai type.
