@@ -86,7 +86,7 @@ Here is another monster, but one that utilizes a different AI
         "id":"Gaben",
         "char":"@",
         "color": "chartreuse",
-	"chance":[[1, 3]],
+        "chance":[[1, 3]],
 	"hp":80,
 	"defense":9,
 	"power":20,
