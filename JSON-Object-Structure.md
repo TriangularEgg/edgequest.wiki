@@ -66,7 +66,7 @@ Here is a basic enemy, a 'silver elite'
 	    "power":5,
 	    "xp":35,
         "mana":0,
-	"death_func":"normal",
+	    "death_func":"normal",
         "attack_msg":"",
         "ai": "normal"
     },
