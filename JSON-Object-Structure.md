@@ -49,6 +49,25 @@ This is different because it's an equipment type. Equipments are what you might 
 
 'weapon_func' sets the function that is called when the weapon is activated with the 'f' key
 
+#### Armor
+
+    "stattrakfedora": {
+        "name": "StatTrak Fedora | Fade (Fac New)",
+        "id": "stattrakfedora",
+        "char": "^",
+        "color": "dark_crimson",
+        "chance": [[1, 10]],
+        "type": "equipment",
+        "subtype": "armor",
+        "slot": "head",
+        "power": 5,
+        "defense": 10,
+        "hp": 100,
+        "mana": 50
+    },
+
+Much like the katana weapon, the fedora in this example is an equipment item. It's essentially a stripped down version of a weapon, but equipped on a different slot of the body.
+
 ## Monster
 
 #### Basic Monster
