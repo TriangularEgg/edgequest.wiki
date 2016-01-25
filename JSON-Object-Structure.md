@@ -3,7 +3,9 @@
 EdgeQuest interprets JSON files to create a numerous amount of monsters and enemies.
 In case if you wanted to make your very own, here is the structure of some basic items and monsters.
 
-## Item
+## Items
+
+#### Usable Items
 
 Here's a basic 'mountain dew' item
 
@@ -19,6 +21,8 @@ Here's a basic 'mountain dew' item
 
 As you can see, the name of the object must equal the id.
 You can give the item customizable features such as the character (char) and the color (color). Type must be item for all usable items. The effect of this item is a healing effect or "heal", which is essentially just a flag that says a certain function must be called when the item is used.
+
+#### Weapons
 
 Here is another item
 
@@ -47,6 +51,8 @@ This is different because it's an equipment type. Equipments are what you might 
 
 ## Monster
 
+#### Basic Monster
+
 Here is a basic enemy, a 'silver elite'
 
     "silverelite": {
@@ -70,6 +76,8 @@ Monsters have names, ids, chars, colors, just like items but also have mana valu
 'death_func' chooses a death function to call when the monster dies, and "ai" is the starting ai type. 
 
 'attack_msg' changes the message when the enemy attacks the player, much like the 'attack_msg' tag of weapons.
+
+#### Talking Monster
 
 Here is another monster, but one that utilizes a different AI
 
