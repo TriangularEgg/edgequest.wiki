@@ -31,6 +31,7 @@ Here is another item
         "type": "equipment",
         "subtype": "weapon",
         "attack_msg": "strikes with the power of flowing water",
+        "weapon_func": "katana",
         "slot": "right hand",
         "power": 2,
         "defense": 0,
@@ -38,7 +39,11 @@ Here is another item
         "mana": 0
     },
 
-This is different because it's an equipment type. Equipments are what you might think, an equipable item. Equipments cannot be usable, keep note. Equipments also can give bonuses to player stats such as defense, hp, mana, and power. This katana gives a bonus to power, because it's a weapon. The slot is where the armor will be equipped to, for example the leg or arm or hand. 'attack_msg' is a tag only for equipments with weapon subtypes. attack_msg changes the default message when player attacks things.
+This is different because it's an equipment type. Equipments are what you might think, an equipable item. Equipments cannot be usable, keep note. Equipments also can give bonuses to player stats such as defense, hp, mana, and power. This katana gives a bonus to power, because it's a weapon. The slot is where the armor will be equipped to, for example the leg or arm or hand. 'attack_msg' is a tag only for equipments with weapon subtypes. 
+
+'attack_msg' changes the default message when player attacks things.
+
+'weapon_func' sets the function that is called when the weapon is activated with the 'f' key
 
 ## Monster
 
@@ -60,4 +65,37 @@ Here is a basic enemy, a 'silver elite'
         "ai": "normal"
     },
 
-Monsters have names, ids, chars, colors, just like items but also have mana values for spellcasting (not implemented), ai types, and a death function. They also have stats identical to the player. This enemy has 20 HP and gives 35 XP on death. "death_func" chooses a death function to call when the monster dies, and "ai" is the starting ai type. 'attack_msg' changes the message when the enemy attacks the player, much like the 'attack_msg' tag of weapons.
+Monsters have names, ids, chars, colors, just like items but also have mana values for spellcasting (not implemented), AI types, and a death function. They also have stats identical to the player. This enemy has 20 HP and gives 35 XP on death. 
+
+'death_func' chooses a death function to call when the monster dies, and "ai" is the starting ai type. 
+
+'attack_msg' changes the message when the enemy attacks the player, much like the 'attack_msg' tag of weapons.
+
+Here is another monster, but one that utilizes a different AI
+
+    "Gaben": {
+        "name":"Gaben, Lord of Steam",
+        "id":"Gaben",
+        "char":"@",
+        "color": "chartreuse",
+	"chance":[[1, 3]],
+	"hp":80,
+	"defense":9,
+	"power":20,
+	"xp":4200,
+        "mana":0,
+	"death_func":"talk",
+        "death_talk":"I curse you... with the R8",
+        "attack_msg":"VAC bans",
+        "ai": "talk",
+        "speech": [
+            "I think you need a VACation",
+            "Hi, Gaben here",
+            "Do I smell aimbot hacks?",
+            "This server is VAC secured",
+            "Remember to gamble all your knives on C9"
+        ],
+        "rate":90
+    },
+
+As You can see, it looks very similar to the other monster. However Gaben gives more XP on death (rightfully so). Gaben also talks, as he is defined with the talk ai which translates to the TalkingMonster class in the python code. He has an array with his speech strings, and a speech rate of 90. Rate is a value from 0-99 that is compared to a random number from 1-100. If the random number is higher than the rate value, the monster will talk. As you can see from this example, Gaben talks sparingly.
