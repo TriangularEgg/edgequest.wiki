@@ -19,6 +19,8 @@ q - toggle siphon ability
 
 t - taunt
 
+f - fire firearm
+
 \> - go down stairs
 
 < - go up stairs
