@@ -1,5 +1,7 @@
 # How to Play
 
+## Controls
+
 Numpad/Arrowkeys/Vim keys: Move
 
 Click: Move to spot
@@ -27,6 +29,7 @@ q - Toggle siphon spell
 ? - Open this menu
 
 ### Debug Commands
+
 r - Reload a new map
 
 z - Spawn monster console
