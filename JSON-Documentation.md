@@ -86,7 +86,7 @@ Here is an example monster with a basic AI from the monster JSON in `json/monste
 | id            | string         | ID that monster is called in the JSON                                             |
 | char          | char           | Character that the monster is drawn with on the screen                            |
 | color         | color string   | String color that relates to a color in the dictionary in `settings.py`           |
-| chance        | 2D list        | Each sublist is the [chance, floor] that the monster will spawn on                |
+| chance        | 2D list of ints| [Read more here](https://github.com/surrsurus/edgequest/wiki/The-Chance-System)                    |
 | hp            | int            | HP of the monster                                                                 |
 | defense       | int            | Defense of the monster                                                            |
 | power         | int            | Power of the monster                                                              |
@@ -187,7 +187,7 @@ Here is an example usable item from the item JSON in `json/item.json`
 | id            | string         | ID that item is called in the JSON                                      |
 | char          | char           | Character that the item is drawn with on the screen                     |
 | color         | color string   | String color that relates to a color in the dictionary in `settings.py` |
-| chance        | 2D list        | Each sublist is the [chance, floor] that the item will spawn on         |
+| chance        | 2D list        | [Read more here](https://github.com/surrsurus/edgequest/wiki/The-Chance-System)         |
 | type          | type string    | String that defines item type. `item` declares a usable item            |
 | effect        | effect string  | String that points to an effect function                                |
 
