@@ -171,6 +171,85 @@ All JSON keys are the same as the talking monster AI should be set to `rangedtal
 
 Here is an example usable item from the item JSON in `json/item.json`
 
+    "mtndew": {
+        "name": "mountain dew",
+        "id": "mtndew",
+        "char": "!",
+        "color": "light_green",
+        "chance": [[50, 1]],
+        "type": "item",
+        "effect": "heal"
+    },
+
+| JSON key      | Expected Value | Details                                                                 |
+| ------------- |:--------------:| -----------------------------------------------------------------------:|
+| name          | string         | Name of item                                                            |
+| id            | string         | ID that item is called in the JSON                                      |
+| char          | char           | Character that the item is drawn with on the screen                     |
+| color         | color string   | String color that relates to a color in the dictionary in `settings.py` |
+| chance        | 2D list        | Each sublist is the [chance, floor] that the monster will spawn on      |
+| type          | type string    | String that defines item type. `item` declares a usable item            |
+| effect        | effect string  | String that points to an effect function                                |
+
 Here is an example equipment item from the item JSON in `json/item.json`
 
+    "katana": {
+        "name": "katana",
+        "short_name": "",
+        "id": "katana",
+        "char": "/",
+        "color": "sky",
+        "chance":[[10, 2]],
+        "type": "equipment",
+        "subtype": "weapon",
+        "slot": "right hand",
+        "attack_msg": "slashes",
+        "weapon_func": "katana",
+        "power": 3,
+        "defense": 0,
+        "hp": 0,
+        "mana": 0
+    },
+
+All previously mentioned keys do the same thing here.
+
+| JSON key      | Expected Value | Details                                                                          |
+| ------------- |:--------------:| --------------------------------------------------------------------------------:|
+| type          | type string    | String that defines item type. `equipment` declares a usable item                |
+| subtype       | subtype string | String that determines equipment subtype, weapon, armor, or firearm              |
+| slot          | slot string    | String that points to what slot the equipment will be equipped in                |
+| attack_msg    | string         | String that says how the player attacks, i.e. "player attack_msg monster for..." |
+| weapon_func   | func string    | String that points to a specific function to be called on weapon use             |
+| power         | int            | Power bonus item gives                                                           |
+| defense       | int            | Defense bonus item gives                                                         |
+| hp            | int            | HP bonus item gives                                                              |
+| mana          | int            | Mana bonus item gives                                                            |
+
+Armor can be created by setting subtype to armor, setting a defense bonus, and setting the slot to a body location (torso, legs, head, etc. see other items for more information)
+
 Here is an example firearm item from the item JSON in `json/item.json`
+
+    "r8": {
+        "name": "R8 Revolver",
+        "short_name": "R8",
+        "id": "r8",
+        "char": ",",
+        "color": "red",
+        "chance":[[1, 3]],
+        "type": "equipment",
+        "subtype": "firearm",
+        "slot": "right hand",
+        "attack_msg": "bashes",
+        "weapon_func": "firearm",
+        "power": -3,
+        "defense": 0,
+        "hp": 0,
+        "mana": 0,
+        "ranged": 15
+    },
+
+All previously mentioned keys do the same thing as before
+
+| JSON key      | Expected Value | Details                                                                          |
+| ------------- |:--------------:| --------------------------------------------------------------------------------:|
+| ranged        | int            | Ranged damage item does                                                          |
