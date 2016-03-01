@@ -15,3 +15,7 @@ Make a pull request on the EdgeQuest github page and we'll review your code and 
 ### I want to fork EdgeQuest and make my own game!
 
 Go right ahead! Make sure to comply to the license we use, however. You can find information on that [here](https://github.com/surrsurus/edgequest/wiki/License)
+
+### I want to mod EdgeQuest!
+
+Take a look at the [JSON Documentation](https://github.com/surrsurus/edgequest/wiki/JSON-Documentation) first.
