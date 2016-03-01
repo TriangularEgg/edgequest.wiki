@@ -2,7 +2,7 @@
 
 Thank you for playing (or at least taking an interest in playing) EdgeQuest!
 
-If you're just starting out with EdgeQuest make sure to take a look at the How to Play Guide on the wiki as well.
+If you're just starting out with EdgeQuest make sure to take a look at the [How to Play Guide](https://github.com/surrsurus/edgequest/wiki/How-to-Play) on the wiki as well.
 
 ### I want to get more involved with EdgeQuest, but I can't program
 
