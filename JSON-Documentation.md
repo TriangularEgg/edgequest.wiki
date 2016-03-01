@@ -75,3 +75,9 @@ Here is an example usable item from the item JSON in `json/item.json`
 Here is an example equipment item from the item JSON in `json/item.json`
 
 Here is an example firearm item from the item JSON in `json/item.json`
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+|               |               |       |
+|               |               |       |
+|               |               |       |
