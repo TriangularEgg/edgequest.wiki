@@ -75,7 +75,7 @@ Here is an example monster with a basic AI from the monster JSON in `json/monste
       	"power":3,
       	"xp":10,
         "mana":0,
-   	"death_func":"normal",
+   	    "death_func":"normal",
         "attack_msg":"bugs",
         "ai": "normal"
     }
