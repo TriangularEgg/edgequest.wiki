@@ -64,9 +64,82 @@ The `erroneous` theme at the bottom is a test for the `colors.py` to set colors 
 
 Here is an example monster with a basic AI from the monster JSON in `json/monsters.json`
 
+    "gridbug": {
+        "name": "grid bug",
+        "id":"gridbug",
+        "char": "o",
+        "color": "lime",
+        "chance":[[30, 1], [0, 3]],
+      	"hp":15,
+      	"defense":1,
+      	"power":3,
+      	"xp":10,
+        "mana":0,
+   	"death_func":"normal",
+        "attack_msg":"bugs",
+        "ai": "normal"
+    }
+
 Here is an example monster with a talking AI from the monster JSON in `json/monsters.json`
 
+    "kevin": {
+        "name":"Kevin",
+        "id":"kevin",
+        "char":"@",
+        "color": "lime",
+      	"chance":[[1, 1]],
+      	"hp":100,
+      	"defense":4,
+      	"power":2,
+      	"xp":300,
+        "mana":0,
+      	"death_func":"talk",
+        "death_talk":"I'll be back... swift-ly",
+        "attack_msg":"Javas",
+        "ai": "talk",
+        "speech": [
+            "Python is just a scripting language.",
+            "If you made this game in Java, you could have real graphics",
+            "If you want real graphics you have to use C",
+            "...",
+            "...",
+            "...",
+            "...",
+            "...",
+            "...",
+            "...",
+            "...",
+            "..."
+        ],
+        "rate":60
+    },
+
 Here is an example monster with a ranged and talking AI from the monster JSON in `json/monsters.json`
+
+    "ct": {
+        "name":"Counter-Terrorist",
+        "id":"ct",
+        "char":"@",
+        "color": "ct_color",
+        "chance":[[50, 5]],
+        "hp":25,
+        "defense":2,
+        "power":6,
+        "xp":50,
+        "mana":0,
+        "death_func":"normal",
+        "attack_msg":"shoots",
+        "ai": "rangedtalk",
+        "speech": [
+            "GO!",
+            "Fire in the hole!",
+            "I'm defusing the bomb!",
+            "Smoke Out!",
+            "I'm in Position",
+            "Storm the Front"
+        ],
+        "rate":90
+    },
 
 ## Items
 
