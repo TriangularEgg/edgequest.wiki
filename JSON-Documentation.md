@@ -80,6 +80,22 @@ Here is an example monster with a basic AI from the monster JSON in `json/monste
         "ai": "normal"
     }
 
+| JSON key      | Expected Value | Details                                                                           |
+| ------------- |:--------------:| ---------------------------------------------------------------------------------:|
+| name          | string         | Name of monster                                                                   |
+| id            | string         | ID that monster is called in the JSON                                             |
+| char          | char           | Character that the monster is drawn with on the screen                            |
+| color         | color string   | String color that relates to a color in the dictionary in `settings.py`           |
+| chance        | 2D list        | Each sublist is the [chance, floor] that the monster will spawn on                |
+| hp            | int            | HP of the monster                                                                 |
+| defense       | int            | Defense of the monster                                                            |
+| power         | int            | Power of the monster                                                              |
+| xp            | int            | Experience the monster yields for defeating                                       |
+| mana          | int            | How much mana the monster has (unused as of now)                                  |
+| death_func    | func string    | String that points to a specific function to be called on monster death           |
+| attack_msg    | string         | String that says how the monster attacks, i.e. "Monster attack_msg player for..." |
+| ai            | ai string      | String that points to a specific AI class                                         |
+
 Here is an example monster with a talking AI from the monster JSON in `json/monsters.json`
 
     "kevin": {
@@ -148,9 +164,3 @@ Here is an example usable item from the item JSON in `json/item.json`
 Here is an example equipment item from the item JSON in `json/item.json`
 
 Here is an example firearm item from the item JSON in `json/item.json`
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-|               |               |       |
-|               |               |       |
-|               |               |       |
