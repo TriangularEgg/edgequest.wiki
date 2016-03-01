@@ -187,7 +187,7 @@ Here is an example usable item from the item JSON in `json/item.json`
 | id            | string         | ID that item is called in the JSON                                      |
 | char          | char           | Character that the item is drawn with on the screen                     |
 | color         | color string   | String color that relates to a color in the dictionary in `settings.py` |
-| chance        | 2D list        | Each sublist is the [chance, floor] that the monster will spawn on      |
+| chance        | 2D list        | Each sublist is the [chance, floor] that the item will spawn on         |
 | type          | type string    | String that defines item type. `item` declares a usable item            |
 | effect        | effect string  | String that points to an effect function                                |
 
