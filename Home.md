@@ -6,6 +6,6 @@ EdgeQuest also features perma-death, random map generation, turn-based combat, a
 
 If you're here, you are probably here for one of two reasons:
 * You are a [player](https://github.com/surrsurus/edgequest/wiki/Player's-Guide)
-* You are a [developer](https://github.com/surrsurus/edgequest/wiki/Developer's-Guide)
+* You are a [developer or modder](https://github.com/surrsurus/edgequest/wiki/Developer's-Guide)
 
 Please see the respective pages for players and developers
