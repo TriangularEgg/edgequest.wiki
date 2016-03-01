@@ -7,7 +7,8 @@ EdgeQuest is licensed under the GPLv3 as an open source, free to play game. Edge
 2. The freedom to distribute exact copies to others, when you wish. 
 3. The freedom to distribute copies of your modified versions to others, when you wish.
 
-You may change and edit the source code freely, or even make your own versions of EdgeQuest, as **long as the new copy also uses the GPLv3**. 
+You may change and edit the source code freely, or even make your own versions of EdgeQuest, as **long as the new copy also uses the GPLv3**. All works in this repository are meant to be utilized under this license with the exception of the [simplejson](https://github.com/simplejson/simplejson) and [libtcod](https://bitbucket.org/libtcod/libtcod) which are not my property. **Please see the respective licenses!**
+
 
 Please read about the GPLv3 [here](https://www.gnu.org/licenses/gpl-3.0.html) for further legal information.
 
