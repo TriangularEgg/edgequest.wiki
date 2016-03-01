@@ -1,1 +1,17 @@
-Nothing here yet
+# Developer's Guide
+
+Thank you for taking an interest in programming for EdgeQuest! We appreciate all the help we can get.
+
+# Common Questions
+
+### Your code sucks and/or doesn't comply to PEP8!
+
+The code arguably could use a lot of work, and we are working on it! However in terms of PEP8 we comply to our own internal standards. Sue me.
+
+### I have code I'd like to submit
+
+Make a pull request on the EdgeQuest github page and we'll review your code and we'll add it if we like it. It's not a guarantee that if you make a pull you'll get in. We also like to retain some level of quality.
+
+### I want to fork EdgeQuest and make my own game!
+
+Go right ahead! Make sure to comply to the license we use, however. You can find information on that [here](https://github.com/surrsurus/edgequest/wiki/License)
