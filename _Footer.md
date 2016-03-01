@@ -1,1 +1,1 @@
-EdgeQuest: A Game by [Gray](http://github.com/surrsurus) | [EdgeQuest Official Website](http://edgequest.github.io) | EdgeQuest is licensed under the [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html)
+EdgeQuest: A Game by [Gray](http://github.com/surrsurus) | [EdgeQuest Official Website](http://edgequest.github.io) | EdgeQuest is licensed under the [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html), some rights reserved
