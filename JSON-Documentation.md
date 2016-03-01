@@ -59,3 +59,19 @@ Here is an example JSON file for `colors.json`:
 * Accent colors are for the wall decorations
 
 The `erroneous` theme at the bottom is a test for the `colors.py` to set colors to the default. If you make changes, you can test the error handling with erroneous, or your theme (preferably you should test both, especially if you change code in `colors.py`)
+
+## Monsters
+
+Here is an example monster with a basic AI from the monster JSON in `json/monsters.json`
+
+Here is an example monster with a talking AI from the monster JSON in `json/monsters.json`
+
+Here is an example monster with a ranged and talking AI from the monster JSON in `json/monsters.json`
+
+## Items
+
+Here is an example usable item from the item JSON in `json/item.json`
+
+Here is an example equipment item from the item JSON in `json/item.json`
+
+Here is an example firearm item from the item JSON in `json/item.json`
