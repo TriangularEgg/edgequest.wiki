@@ -130,7 +130,8 @@ Here is an example monster with a talking AI from the monster JSON in `json/mons
         "rate":60
     },
 
-All JSON keys are the same as the basic monster, with a few new ones. AI should be set to `talk` if you want your monster to talk
+All JSON keys are the same as the basic monster, with a few new ones. AI should be set to `talk` if you want your monster to talk.
+
 | JSON key      | Expected Value  | Details                                         |
 | ------------- |:---------------:| -----------------------------------------------:|
 | death_talk    | string          | String monster says on death                    |
