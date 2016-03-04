@@ -2,40 +2,28 @@
 
 ## Controls
 
-Numpad/Arrowkeys/Vim keys: Move
+| Key                             | Result                |
+| ------------------------------- |:---------------------:|
+| Numpad or Arrowkeys or Vim keys | Move                  |
+| Click                           | Move to Spot          |
+| . or 5                          | Wait                  |
+| i                               | Open Inventory        |
+| e                               | Manage Equipment      |
+| E                               | Manage Food           |
+| g                               | Get item below        |
+| d                               | Drop item             |
+| \>                              | Go Down Stairs        |
+| <                               | Go Up Stairs          |
+| c                               | View Stats            |
+| m                               | Fire Edge Missile     |
+| q                               | Toggle Siphon Spell   |
+| ?                               | Open How to Play Menu |
 
-Click: Move to spot
+## Debug Commands
 
-. - Wait
-
-i - Open Inventory
-
-e - Open Equipment
-
-E - Eat Food
-
-g - Grab item below you
-
-d - Drop item
-
-\> - Go Down Stairs
-
-< - Go Up Stairs
-
-c - View Stats
-
-m - Fire Edge missile
-
-q - Toggle siphon spell
-
-? - Open this menu
-
-### Debug Commands
-
-r - Reload a new map
-
-z - Spawn monster console
-
-x - Spawn item console
-
-v - Kill all on level
+| Key | Result                     |
+| --- |:--------------------------:|
+| r   | Reload the map             |
+| z   | Open spawn monster console |
+| x   | Open spawn item console    |
+| v   | Kill all on level          |
