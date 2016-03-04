@@ -12,6 +12,8 @@ i - Open Inventory
 
 e - Open Equipment
 
+E - Eat Food
+
 g - Grab item below you
 
 d - Drop item
