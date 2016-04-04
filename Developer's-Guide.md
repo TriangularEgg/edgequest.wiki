@@ -2,6 +2,8 @@
 
 Thank you for taking an interest in programming for EdgeQuest! We appreciate all the help we can get.
 
+The first thing you should know is that this wiki will probably pertain only to content and code found in the latest master versions. Testing versions are sparingly commented and documented, and not to mention highly unstable and prone to breaking. It is recommended you build on top of edgequest's master branch, and leave testing alone.
+
 # Common Questions
 
 ### Your code sucks and/or doesn't comply to PEP8!
