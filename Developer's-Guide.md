@@ -6,6 +6,10 @@ The first thing you should know is that this wiki will probably pertain only to 
 
 # Common Questions
 
+### How does EdgeQuest work?
+
+The best way to find out how it works is to jump into the code and read the comments. Even if you don't know Python, the comments should shed some light on the inner mechanisms that drive EdgeQuest.
+
 ### Your code sucks and/or doesn't comply to PEP8!
 
 The code arguably could use a lot of work, and we are working on it! However in terms of PEP8 we comply to our own internal standards. Sue me.
